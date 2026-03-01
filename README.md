@@ -1,2 +1,21 @@
-# Student-Registration-Form
-Developed a Student Registration Form using HTML, CSS, and JavaScript to collect and validate student details. Designed a responsive and user-friendly interface to simulate real-world registration systems.
+# Advanced Student Registration Form
+
+This project is built using HTML, CSS, and JavaScript with LocalStorage.
+
+## Features
+
+• Add Student  
+• View Student  
+• Edit Student  
+• Delete Student  
+• Data saved in LocalStorage  
+
+## Technologies
+
+HTML  
+CSS  
+JavaScript  
+
+## Author
+
+Chandu Lal
